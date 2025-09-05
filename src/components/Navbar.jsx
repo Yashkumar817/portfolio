@@ -15,7 +15,10 @@ export default function Navbar() {
         <div className="text-2xl md:text-3xl font-extrabold tracking-tight text-brand-700">
           Yash Kumar
         </div>
-        <ul className="flex items-center gap-3 md:gap-6">
+        <ul
+          className="flex items-center gap-3 md:gap-6 overflow-x-auto whitespace-nowrap max-w-full no-scrollbar"
+          style={{ WebkitOverflowScrolling: 'touch', touchAction: 'pan-x' }}
+        >
           {navItems.map((item) => (
             <li key={item.name} className="relative">
               <NavLink
@@ -29,7 +32,9 @@ export default function Navbar() {
             </li>
           ))}
           <li>
-            <a href="/contact" className="nav-cta">Let’s Talk</a>
+            <a href="/contact" className="nav-cta">
+              Let’s Talk
+            </a>
           </li>
         </ul>
       </div>
