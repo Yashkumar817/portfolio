@@ -1,4 +1,5 @@
 import React from "react";
+import profilePhoto from "../assets/PHOTO-2025-10-04-18-10-33 copy.jpg";
 
 export default function About() {
   return (
@@ -17,16 +18,18 @@ export default function About() {
           {/* Profile Section */}
           <div className="lg:col-span-1 animate-slide-up">
             <div className="card-surface p-8 text-center sticky top-24">
-              <div className="w-48 h-48 mx-auto mb-6 rounded-2xl overflow-hidden shadow-2xl">
-                <img 
-                  src="/profile.jpg" 
-                  alt="Yash Kumar - Frontend Developer" 
-                  className="w-full h-full object-contain object-center" 
+              <div className="w-45 h-45 mx-auto mb-6 rounded-2xl overflow-hidden shadow-2xl">
+                <img
+                  src={profilePhoto}
+                  alt="Yash Kumar - Frontend Developer"
+                  className="w-full h-full object-contain object-center"
                 />
               </div>
-              <h2 className="text-3xl font-bold gradient-text mb-4">Yash Kumar</h2>
+              <h2 className="text-3xl font-bold gradient-text mb-4">
+                Yash Kumar
+              </h2>
               <p className="text-lg text-gray-600 mb-6">Frontend Developer</p>
-              
+
               {/* Contact Info */}
               <div className="space-y-3 text-sm">
                 <div className="flex items-center justify-center gap-2 text-gray-600">
@@ -54,7 +57,15 @@ export default function About() {
                 Objective
               </h3>
               <p className="text-gray-700 leading-relaxed text-lg">
-                A highly motivated and results-oriented college student with a comprehensive understanding of programming languages, including HTML, CSS, JavaScript, Python, React and C. Passionate about front-end development, I am dedicated to creating responsive, visually appealing, and user-friendly web applications. I am seeking a challenging opportunity to apply my technical expertise, collaborate with seasoned developers, and enhance my knowledge in front-end technologies while contributing to groundbreaking projects.
+                A highly motivated and results-oriented college student with a
+                comprehensive understanding of programming languages, including
+                HTML, CSS, JavaScript, Python, React and C. Passionate about
+                front-end development, I am dedicated to creating responsive,
+                visually appealing, and user-friendly web applications. I am
+                seeking a challenging opportunity to apply my technical
+                expertise, collaborate with seasoned developers, and enhance my
+                knowledge in front-end technologies while contributing to
+                groundbreaking projects.
               </p>
             </div>
 
@@ -69,14 +80,18 @@ export default function About() {
                   <h4 className="text-xl font-semibold text-gray-800 mb-2">
                     Raj Kumar Goel Institute of Technology, Ghaziabad
                   </h4>
-                  <p className="text-gray-600 mb-1">B.Tech in Computational Science</p>
+                  <p className="text-gray-600 mb-1">
+                    B.Tech in Computational Science
+                  </p>
                   <p className="text-sm text-gray-500">Expected: May 2025</p>
                 </div>
                 <div className="border-l-4 border-teal-500 pl-6">
                   <h4 className="text-xl font-semibold text-gray-800 mb-2">
                     CPS International, Vaishali, Ghaziabad
                   </h4>
-                  <p className="text-gray-600 mb-1">Intermediate (2021) - 84%</p>
+                  <p className="text-gray-600 mb-1">
+                    Intermediate (2021) - 84%
+                  </p>
                   <p className="text-gray-600">High School (2019) - 82%</p>
                 </div>
               </div>
@@ -92,17 +107,28 @@ export default function About() {
                 <div className="text-center p-4 rounded-xl bg-gradient-to-br from-blue-50 to-indigo-50">
                   <span className="text-4xl mb-3 block">🎨</span>
                   <h4 className="font-bold text-indigo-600 mb-2">Creativity</h4>
-                  <p className="text-gray-600 text-sm">I love experimenting with new ideas and bringing fresh perspectives to every project.</p>
+                  <p className="text-gray-600 text-sm">
+                    I love experimenting with new ideas and bringing fresh
+                    perspectives to every project.
+                  </p>
                 </div>
                 <div className="text-center p-4 rounded-xl bg-gradient-to-br from-teal-50 to-blue-50">
                   <span className="text-4xl mb-3 block">🤝</span>
-                  <h4 className="font-bold text-blue-500 mb-2">Collaboration</h4>
-                  <p className="text-gray-600 text-sm">Working with others inspires me to grow and deliver better results together.</p>
+                  <h4 className="font-bold text-blue-500 mb-2">
+                    Collaboration
+                  </h4>
+                  <p className="text-gray-600 text-sm">
+                    Working with others inspires me to grow and deliver better
+                    results together.
+                  </p>
                 </div>
                 <div className="text-center p-4 rounded-xl bg-gradient-to-br from-purple-50 to-teal-50">
                   <span className="text-4xl mb-3 block">🚀</span>
                   <h4 className="font-bold text-teal-600 mb-2">Growth</h4>
-                  <p className="text-gray-600 text-sm">Continuous learning and improvement are at the heart of my journey as a developer.</p>
+                  <p className="text-gray-600 text-sm">
+                    Continuous learning and improvement are at the heart of my
+                    journey as a developer.
+                  </p>
                 </div>
               </div>
             </div>
@@ -114,8 +140,16 @@ export default function About() {
                 Hobbies & Interests
               </h3>
               <div className="flex flex-wrap gap-3">
-                {['Music', 'Travel', 'Photography', 'Gaming', 'Art', 'Reading', 'Coding'].map((hobby, index) => (
-                  <span 
+                {[
+                  "Music",
+                  "Travel",
+                  "Photography",
+                  "Gaming",
+                  "Art",
+                  "Reading",
+                  "Coding",
+                ].map((hobby, index) => (
+                  <span
                     key={hobby}
                     className="skill-badge"
                     style={{ animationDelay: `${index * 0.1}s` }}
